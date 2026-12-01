@@ -1,0 +1,3 @@
+body { font-family: Arial, sans-serif; margin: 30px auto; max-width: 850px; text-align: center; }
+* { box-sizing: border-box; }
+body { background: #eff29c; } h1 { background: #32a47d; color: white; padding: 15px; } ul { list-style: none; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; } a { display: grid; place-items: center; width: 95px; height: 75px; border-radius: 50%; background: #af2029; color: white; text-decoration: none; } a:hover { background: #75151b; } .letterpress { font-size: 28px; font-weight: bold; }
