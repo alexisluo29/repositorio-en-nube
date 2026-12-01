@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>Orden de Pizza</title>
+    <link rel="stylesheet" href="css/pizza.css">
+    <script src="js/pizza.js"></script>
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>ORDEN DE PIZZA</h1>
+        <div class="caja-formulario">
+            <h2>Tamaño e ingredientes</h2>
+            <form id="pizzaForm">
+                <p>Size:
+                    <label><input type="radio" name="tamano" value="8" checked> Pequeña</label>
+                    <label><input type="radio" name="tamano" value="12"> Mediana</label>
+                    <label><input type="radio" name="tamano" value="16"> Gigante</label>
+                </p>
+                <p>Ingredientes:
+                    <label><input type="checkbox" name="ingrediente" value="1"> Hongos</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Cebolla</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Aceitunas</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Jamón</label>
+                    <label><input type="checkbox" name="ingrediente" value="1"> Pepperoni</label>
+                </p>
+                <p>Total: $ <input type="text" id="resultado" value="0.00" readonly
+                        style="width: 50px; border: 1px solid #999;"></p>
+                <button type="button" id="calcular">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
